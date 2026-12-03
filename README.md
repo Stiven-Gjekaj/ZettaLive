@@ -87,7 +87,7 @@ You need Node.js 24 or newer.
 
 ## License
 
-MIT. See [LICENSE](LICENSE). The Karla font has the SIL Open Font License,
+CC BY-NC 4.0. You can fork, change, and share it with credit, but not for a commercial purpose. See [LICENSE](LICENSE). The Karla font has the SIL Open Font License,
 see [licenses/Karla-OFL.txt](licenses/Karla-OFL.txt).
 
 ## Repository description
